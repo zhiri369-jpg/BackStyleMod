@@ -27,8 +27,7 @@ jobs:
           packages: 'platform-tools'
 
       - name: Install Android SDK
-        run: sdkmanager "platforms;android-37"
-
+        run: sdkmanager "platforms;android-37.0"
       - name: Build APK
         run: |
           chmod +x ./gradlew
